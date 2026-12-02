@@ -26,10 +26,10 @@ const features = [
   {
     file: 'knot-tying', manualStem: 'md-manual_knot-tying',
     demo: { en: 'Knot Tying demo', 'zh-CN': '打结演示', ja: '結び目ツールのデモ', ko: '매듭 묶기 데모' },
-    en: ['Knot Tying', 'Tie fabric into natural knots and save them as presets to reuse in other projects.', 'In a scene with an avatar, choose a knot preset, lay a strip of fabric along its curve, then run the tying simulation.'],
-    'zh-CN': ['打结', '将布料打成自然的绳结，并保存为预设，方便在其他项目中复用。', '在有虚拟模特的场景中，选一个您想试的绳结预设，沿绳结曲线排布布条，再运行打结模拟。'],
-    ja: ['結び目ツール', '生地で自然な結び目を作ります。また、プリセットとして保存すると別のプロジェクトでも再利用が可能です。', 'アバターのいるシーンで結び目のプリセットを選びます。カーブに沿って細長い生地を配置し、「結ぶ」をクリックして結ぶシミュレーションを実行してみましょう。'],
-    ko: ['매듭 묶기', '원단을 자연스럽게 묶어 매듭을 만들고, 프리셋으로 저장해 다른 프로젝트에서도 사용할 수 있습니다.', '아바타가 있는 장면에서 매듭 프리셋을 선택하세요. 매듭 커브에 맞춰 원단 띠를 배치한 뒤 시뮬레이션을 실행해 보세요.'],
+    en: ['Knot Tying', 'Tie fabric patterns into knots and save knot curves as reusable presets.', 'Place a knot preset on an avatar, pair a strip of fabric with the knot curve, then click Tie. While it runs, try pinching the fabric in the 3D Window to adjust the shape.'],
+    'zh-CN': ['打结', '将板片打成绳结，并将绳结曲线保存为可复用的预设。', '您可以在虚拟模特上放置一个绳结预设，将布条与绳结曲线配对后单击「打结」。模拟过程中，试着在 3D 窗口里捏持面料，调整绳结形状。'],
+    ja: ['結び目ツール', 'パターンを結んで結び目を作り、カーブを再利用できるプリセットとして保存します。', 'アバターに結び目のプリセットを配置し、細長いパターンと結び目のカーブをペアにして「結ぶ」をクリックします。実行中に3Dウィンドウで生地をつまみ、結び目の形を調整してみましょう。'],
+    ko: ['매듭 묶기', '패턴을 묶어 매듭을 만들고, 매듭 커브를 프리셋으로 저장해 다시 사용할 수 있습니다.', '아바타에 매듭 프리셋을 배치하고, 띠 모양의 패턴을 매듭 커브와 짝지은 뒤 Tie를 클릭하세요. 실행 중에 3D 창에서 원단을 핀칭해 매듭 모양을 조정해 보세요.'],
   },
   {
     file: 'animation-graph',
